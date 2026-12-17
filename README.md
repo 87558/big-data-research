@@ -1,4 +1,4 @@
-Запуск:  python idz_pipeline.py [путь к CSV] 
+Запуск:  python idz_code.py [путь к CSV] 
 
 Нужно:   pip install pandas numpy scipy scikit-learn "matplotlib>=3.10" openpyxl 
 
